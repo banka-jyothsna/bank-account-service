@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: banking-account-service
+
+  profiles:
+    active: dev
+
+logging:
+  level:
+    root: INFO
+    com.example.banking: DEBUG
